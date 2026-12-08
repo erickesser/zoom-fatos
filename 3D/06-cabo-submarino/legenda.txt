@@ -1,0 +1,6 @@
+Um cabo fino como uma mangueira de jardim atravessa o fundo do oceano. E é por ele que passa quase toda a internet do mundo.
+A internet não depende só de satélites: mais de 95% dos dados viajam por cabos no fundo do mar.
+Por dentro, o cabo tem fibras de vidro finas como um fio de cabelo, que levam dados em forma de luz.
+Em volta, camadas de cobre, plástico e aço protegem o cabo da pressão extrema e de âncoras.
+A cada dezenas de quilômetros, aparelhos amplificam a luz, usando energia que vem pelo próprio cabo.
+Assim, quase tudo o que você abre na internet viaja em pulsos de luz por esses cabos no fundo do oceano.

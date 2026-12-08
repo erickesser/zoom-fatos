@@ -1,0 +1,6 @@
+Na Segunda Guerra Mundial, existia um código considerado impossível de quebrar. Mas um matemático criou uma máquina para vencê-lo.
+A máquina Enigma mudava suas configurações todo dia à meia-noite, criando quase 159 quintilhões de combinações possíveis.
+Decifrar isso na mão levaria séculos. Então Alan Turing teve uma ideia radical: construir outra máquina capaz de testar milhares de combinações sozinha.
+Assim nasceu a Bombe, um gigante cheio de tambores giratórios e cabos elétricos que trabalhava sem parar para caçar a chave do dia.
+Turing percebeu que as mensagens sempre repetiam certas palavras, como previsões do tempo. Usando essas pistas, a máquina eliminava milhões de erros em minutos.
+O trabalho de Alan Turing encurtou a guerra em anos, salvou milhões de vidas e criou a base de todos os computadores que usamos hoje.

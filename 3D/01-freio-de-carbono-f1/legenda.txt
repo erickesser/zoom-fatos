@@ -1,0 +1,5 @@
+O freio de um carro de Fórmula 1 quase não funciona frio.
+Feito de carbono-carbono, abaixo de 350 °C o atrito despenca e o piloto perde força na frenagem.
+Mas, numa freada extrema, o disco ultrapassa 1.000 °C e fica incandescente sem perder eficiência.
+Para suportar esse calor sem falhar, cada disco dianteiro recebe mais de 1.000 furos de ventilação — em 2002, eram apenas 72.
+O ar entra pelo centro, percorre esses canais pela força centrífuga e expulsa o calor em segundos, mantendo o freio na janela térmica ideal.

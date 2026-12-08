@@ -1,0 +1,7 @@
+Cresce sozinha, a cada divisão, se ninguém a segurar. Num reator, existe um freio contra isso.
+Quando um átomo de urânio se divide, ele solta nêutrons, e cada nêutron pode dividir outro átomo.
+É a reação em cadeia. Sem controle, cada divisão causa duas, depois quatro, depois oito.
+Dentro do reator há barras de controle, feitas de materiais que engolem nêutrons, como o boro.
+Quando as barras descem, absorvem os nêutrons e a reação desacelera.
+Em emergência, elas caem sozinhas, só pela gravidade, em poucos segundos.
+Sem elas, o átomo se dividiria sem parar, numa reação em cadeia que...
