@@ -1,6 +1,6 @@
 # O freio de carbono da Fórmula 1
 
-Animação 3D feita no Blender com Python (`bpy`), com apoio de Claude.
+Animação 3D que criei no Blender com Python (`bpy`), com o auxílio do Claude.
 
 ![Quadros do vídeo](preview.jpg)
 

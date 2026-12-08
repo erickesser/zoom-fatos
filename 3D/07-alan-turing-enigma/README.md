@@ -1,6 +1,6 @@
 # Alan Turing e o código Enigma
 
-Animação 3D feita no Blender com Python (`bpy`), com apoio de Claude.
+Animação 3D que criei no Blender com Python (`bpy`), com o auxílio do Claude.
 
 ![Quadros do vídeo](preview.jpg)
 

@@ -1,6 +1,6 @@
 # Aço de Damasco Wootz
 
-Animação 3D feita no Blender com Python (`bpy`), com apoio de Antigravity.
+Animação 3D que criei no Blender com Python (`bpy`), com o auxílio do Antigravity.
 
 ![Quadros do vídeo](preview.jpg)
 

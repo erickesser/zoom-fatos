@@ -1,6 +1,7 @@
 # Zoom Fatos
 
 Bastidores das animações 3D do canal Zoom Fatos: como cada vídeo foi construído no Blender.
+São produções minhas, feitas com o auxílio do Claude ou do Antigravity, e não inteiramente por IA.
 
 ## Como a pipeline funciona
 
@@ -15,7 +16,7 @@ Os caminhos locais foram trocados por `CAMINHO_LOCAL`, então os scripts são pa
 
 ## Vídeos
 
-| Vídeo | Feito com |
+| Vídeo | Com auxílio de |
 | :--- | :--- |
 | [O freio de carbono da Fórmula 1](3D/01-freio-de-carbono-f1) | Claude |
 | [A enguia elétrica](3D/02-enguia-eletrica) | Claude |
